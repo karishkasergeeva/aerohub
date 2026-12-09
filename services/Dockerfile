@@ -1,6 +1,6 @@
 # Спільний Dockerfile мікросервісів AeroHub. Збирається з кореня репозиторію:
 #   docker build -f services/Dockerfile --build-arg SERVICE=flight_service .
-FROM python:3.12-slim
+FROM python:3.13-slim
 RUN useradd --create-home --uid 10001 aerohub
 ARG SERVICE
 WORKDIR /srv
